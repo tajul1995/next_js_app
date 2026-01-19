@@ -25,11 +25,11 @@ export default function DashboardLayout({
 }) {
   
   const userInfo={
-    role:"admin"
+    role:"ADMIN"
   }
 
   return (
-    <SidebarProvider>
+    <SidebarProvider> 
       <AppSidebar user={userInfo} />
       <SidebarInset>
         <header className="flex h-16 shrink-0 items-center gap-2 border-b px-4">
@@ -53,7 +53,7 @@ export default function DashboardLayout({
           </Breadcrumb>
         </header>
         <div className="flex flex-1 flex-col gap-4 p-4">
-         {userInfo.role==="admin"?admin:user}
+         {userInfo.role==="ADMIN"?admin:user}
         </div>
       </SidebarInset>
     </SidebarProvider>

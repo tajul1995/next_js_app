@@ -1,7 +1,6 @@
 import * as React from "react"
 
-import { SearchForm } from "@/components/search-form"
-import { VersionSwitcher } from "@/components/version-switcher"
+
 import {
   Sidebar,
   SidebarContent,
@@ -46,11 +45,11 @@ export function AppSidebar({user, ...props }: {user:{role:string}&React.Componen
   let routes:Routes[]=[]
 
 switch (user.role) {
-  case "admin":
+  case "ADMIN":
     routes=adminRoutes
     
     break;
-    case "user":
+    case "USER":
     routes=userRouites
     
     break;

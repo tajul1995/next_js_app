@@ -6,7 +6,7 @@ export const userRouites=[
         
         {
           title: "user manageme",
-          url: "/user-dashboard",
+          url: "/dashboard",
         },
       ],
     },

@@ -6,7 +6,7 @@ export const adminRoutes=[
         
         {
           title: "admin manageme",
-          url: "/user-dashboard",
+          url: "/admin-dashboard",
         },
       ],
     },
